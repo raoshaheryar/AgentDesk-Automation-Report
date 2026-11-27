@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>AgentDesk Playwright Automation dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#summary">Skip to the execution summary</a>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="eyebrow">Public execution dashboard</p>
+      <h1>AgentDesk Playwright Automation</h1>
+      <p class="report-date">Report date 27 November 2026</p>
+      <div class="mast-meta">
+        <span class="chip chip-targeted">Targeted run</span>
+        <span>27 November 2026<span>2.9m</span></span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="banner">Targeted run. These counts are not a full-suite result.</p>
+    <section class="stats" aria-label="Result counts">
+      <article class="stat passed"><h2>Passed</h2><p>2</p></article>
+      <article class="stat failed"><h2>Failed</h2><p>0</p></article>
+      <article class="stat skipped"><h2>Skipped</h2><p>0</p></article>
+      <article class="stat total"><h2>Total</h2><p>2</p></article>
+    </section>
+    <p class="headline-note">Chromium only. TC-ON-010 and the new-account journey were selected by name. The other 23 tests in the suite were not run.</p>
+    <p class="disclaimer">This is a sanitized summary of verified local executions. A targeted run is not a full-suite result. The local HTML report and local execution files are not part of this site.</p>
+    <section id="summary">
+      <h2>Test execution summary</h2>
+      <ul><li>Playwright reported 2 passed and 0 failed in 2.9m.</li><li>TC-ON-010 completed practice setup, reached the signed-in application, signed out, and signed in again.</li><li>The new-account journey reached Overview, signed out, and signed in again.</li><li>Each onboarding screen recorded in those two journeys appeared once, then the run moved to the next screen.</li><li>This targeted run does not replace the last full Chromium suite, which finished earlier the same day with 17 passed and 8 failed.</li></ul>
+    </section>
+    <section>
+      <h2>Automation scenarios covered</h2>
+      <p class="section-lead">These are the areas in the suite. A row here is coverage, not a pass result.</p>
+      <div class="cards"><article><h3>Signed-out welcome</h3><p>Welcome content, benefit articles, the continue action, and setup help.</p></article><article><h3>Entry method</h3><p>Email or phone choice, language switch, and the return to that choice.</p></article><article><h3>Email validation</h3><p>Empty and invalid input stays on the email step. One valid value opens the code step.</p></article><article><h3>Phone validation</h3><p>Digit length, display format, and rejection of short or landline numbers.</p></article><article><h3>Signed-out route guard</h3><p>Later setup paths and protected paths return a signed-out visitor to the start.</p></article><article><h3>Practice setup journey</h3><p>TC-ON-010 continues through practice setup, signs out, and signs in again.</p></article><article><h3>New-account journey</h3><p>Registration reaches Overview, then signs out and signs in again.</p></article><article><h3>Synthetic tax number</h3><p>A generated value meets the 10-digit format rule. The value is not stored in this report.</p></article><article><h3>CI examples</h3><p>Two public documentation examples. They do not sign in to AgentDesk.</p></article></div>
+    </section>
+    <section>
+      <h2>Resolved automation issues</h2>
+      <p class="section-lead">Each item is limited to behavior confirmed by a later recorded run.</p>
+      <div class="cards"><article><h3>Completed onboarding screens were not repeated</h3><p>The latest targeted run passed both journeys. Each recorded screen appeared once and the run advanced to the next screen.</p></article><article><h3>Office and tax-authority steps finished inside both journeys</h3><p>Both journeys in the latest targeted run connected the office program and the tax authority, then continued. Connection values are not included.</p></article><article><h3>One taxpayer was saved and the journey continued</h3><p>The full suite at 10:14 UTC failed both journeys during taxpayer selection. The latest targeted run saved one selected taxpayer in each journey and continued.</p></article><article><h3>The new-account journey passed after an earlier failure the same day</h3><p>At 10:21 UTC the new-account journey passed while TC-ON-010 failed. The latest targeted run passed both journeys.</p></article></div>
+    </section>
+    <section>
+      <h2>Remaining observations</h2>
+      <div class="cards"><article><h3>The last full suite is still 17 passed and 8 failed</h3><p>That Chromium suite started at 10:14 UTC and reported 17 passed, 8 failed, and 0 skipped in 6.1m. It has not been repeated after the later fixes.</p></article><article><h3>Welcome, help, and back cases were not in the latest run</h3><p>Those cases are among the 8 failures from the 10:14 UTC suite. The failure titles are the names recorded then. The latest targeted run did not execute them, so this report does not mark them passed.</p></article><article><h3>An earlier suite the same day did not open the product</h3><p>The 07:54 UTC Chromium suite reported 3 passed and 22 failed in 3.1m. The 3 passes were the two public examples and the synthetic tax-number check. Signed-out product tests did not reach the welcome step because the application was unavailable.</p></article><article><h3>TC-ON-010 failed twice before the passing runs</h3><p>Single-test runs at 10:23 UTC and 10:25 UTC failed. A single-test run at 10:26 UTC passed in 48.7s. The later two-journey run also passed TC-ON-010.</p></article><article><h3>The CI workflow does not run the product suite</h3><p>GitHub Actions runs only the two public example tests. On 25 November 2026 those two passed in 12.6s. That result is not AgentDesk product coverage.</p></article></div>
+    </section>
+    <section>
+      <h2>Previous execution history</h2>
+      <p class="section-lead">Newest first. The first row is the run shown at the top of this page.</p>
+      <div class="table-scroll">
+        <table class="history">
+          <thead>
+            <tr>
+              <th>Execution</th>
+              <th>Scope</th>
+              <th>Passed</th>
+              <th>Failed</th>
+              <th>Skipped</th>
+              <th>Duration</th>
+              <th>Record</th>
+            </tr>
+          </thead>
+          <tbody><tr>
+      <td data-label="Execution">27 November 2026<span>Time not recorded</span></td>
+      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>Onboarding journeys</strong></td>
+      <td data-label="Passed">2</td>
+      <td data-label="Failed">0</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">2.9m</td>
+      <td data-label="Record">Latest verified run, and the run shown above. Chromium only. The other 23 tests were not run.<details><summary>2 passed scenarios recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">27 November 2026<span>10:26 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>TC-ON-010 only</strong></td>
+      <td data-label="Passed">1</td>
+      <td data-label="Failed">0</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">48.7s</td>
+      <td data-label="Record">Single Chromium test. It reached the signed-in application.<details><summary>1 passed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">27 November 2026<span>10:25 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>TC-ON-010 only</strong></td>
+      <td data-label="Passed">0</td>
+      <td data-label="Failed">1</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">Not printed</td>
+      <td data-label="Record">Single Chromium test. Playwright reported 1 failed. No duration was printed.<details><summary>1 failed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">27 November 2026<span>10:23 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>TC-ON-010 only</strong></td>
+      <td data-label="Passed">0</td>
+      <td data-label="Failed">1</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">Not printed</td>
+      <td data-label="Record">Single Chromium test. Playwright reported 1 failed. No duration was printed.<details><summary>1 failed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">27 November 2026<span>10:21 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>Onboarding journeys</strong></td>
+      <td data-label="Passed">1</td>
+      <td data-label="Failed">1</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">1.5m</td>
+      <td data-label="Record">Same two Chromium journeys. The new-account journey passed. TC-ON-010 failed.<details><summary>1 passed scenario recorded</summary><ul><li>new account reaches Overview, signs out, and signs in again</li></ul></details><details><summary>1 failed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">27 November 2026<span>10:14 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-full-suite">Full suite</span><strong>Chromium suite</strong></td>
+      <td data-label="Passed">17</td>
+      <td data-label="Failed">8</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">6.1m</td>
+      <td data-label="Record">Last full Chromium suite. 17 other tests passed and are not listed individually. Failure names are the titles recorded in that run.<details><summary>8 failed scenarios recorded</summary><ul><li>TC-ON-001 welcome tour opens for a signed-out visit</li><li>TC-ON-002 welcome tour auto-advances</li><li>TC-ON-003 pause, manual slide selection, and resume</li><li>TC-ON-004 start opens the entry method</li><li>TC-ON-037 Back and refresh keep the phone step</li><li>TC-ON-038 Help opens and closes setup help</li><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">27 November 2026<span>07:54 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-full-suite">Full suite</span><strong>Chromium suite</strong></td>
+      <td data-label="Passed">3</td>
+      <td data-label="Failed">22</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">3.1m</td>
+      <td data-label="Record">The application was unavailable. The 3 passes are the two public examples and the synthetic tax-number check. Failure names are the titles recorded in that run.<details><summary>3 passed scenarios recorded</summary><ul><li>has title</li><li>get started link</li><li>synthetic VKN meets the live 10-digit rule and is not reused</li></ul></details><details><summary>22 failed scenarios recorded</summary><ul><li>TC-ON-001 welcome tour opens for a signed-out visit</li><li>TC-ON-002 welcome tour auto-advances</li><li>TC-ON-003 pause, manual slide selection, and resume</li><li>TC-ON-004 start opens the entry method</li><li>TC-ON-005 TR/EN switch and Turkish email validation</li><li>TC-ON-006 Continue with email opens the email step</li><li>TC-ON-007 Continue with phone opens the phone step</li><li>TC-ON-008 Change sign-in method returns to the choice</li><li>TC-ON-036 later onboarding URLs are guarded when signed out</li><li>TC-ON-037 Back and refresh keep the phone step</li><li>TC-ON-038 Help opens and closes setup help</li><li>TC-ON-039 mobile welcome and email layout at 375 px</li><li>TC-AUTH-002 Send code stays disabled for empty and blank email</li><li>TC-AUTH-003 invalid email is rejected once, then a valid email opens the code step</li><li>TC-AUTH-004 one invalid edge email stays put, then a valid email opens the code step</li><li>TC-AUTH-014 phone input keeps 10 digits and formats them</li><li>TC-AUTH-015 short and landline numbers are rejected</li><li>TC-AUTH-020 signed-out protected URLs return to welcome</li><li>TC-AUTH-028 Turkish sign-in copy and validation</li><li>TC-AUTH-029 code step cannot be opened before a code is requested</li><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
+    </tr><tr>
+      <td data-label="Execution">25 November 2026<span>14:30 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>CI example tests</strong></td>
+      <td data-label="Passed">2</td>
+      <td data-label="Failed">0</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">12.6s</td>
+      <td data-label="Record">Public documentation examples only. This is not an AgentDesk product run.<details><summary>2 passed scenarios recorded</summary><ul><li>has title</li><li>get started link</li></ul></details></td>
+    </tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Sanitized dashboard for AgentDesk Playwright Automation. The automation source is not published here.</p>
+    </div>
+  </footer>
+</body>
+</html>
