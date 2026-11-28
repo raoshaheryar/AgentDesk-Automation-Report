@@ -16,7 +16,9 @@
       <p class="report-date">Report date 28 November 2026</p>
       <div class="mast-meta">
         <span class="chip chip-full-suite">Full suite</span>
-        <span>28 November 2026 <span>7.0m</span></span>
+        <span class="scope-sep">·</span>
+        <span class="scope-label">Chromium suite</span>
+        <span class="mast-timing">28 November 2026 · 04:49 UTC · 7.0m</span>
       </div>
     </div>
   </header>
@@ -28,7 +30,7 @@
       <article class="stat skipped"><h2>Skipped</h2><p>0</p></article>
       <article class="stat total"><h2>Total</h2><p>25</p></article>
     </section>
-    <p class="headline-note">Full Chromium suite. Every configured Chromium test was executed once. None failed.</p>
+    <p class="headline-note">Newest verified execution. Full Chromium suite. Every configured Chromium test was executed once. None failed.</p>
     <p class="disclaimer">This is a sanitized summary of verified local executions. A targeted run is not a full-suite result. The local HTML report and local execution files are not part of this site.</p>
     <section id="summary">
       <h2>Test execution summary</h2>
@@ -42,7 +44,7 @@
     <section>
       <h2>Resolved automation issues</h2>
       <p class="section-lead">Each item is limited to behavior confirmed by a later recorded run.</p>
-      <div class="cards"><article><h3>MüşavirPro verify records the integration request</h3><p>TC-ON-010 clicks Verify on the expanded program panel. The POST to the reviewed integration path is captured before success is asserted. The 28 November full suite passed that journey.</p></article><article><h3>Completed onboarding screens were not repeated</h3><p>The latest targeted run passed both journeys. Each recorded screen appeared once and the run advanced to the next screen.</p></article><article><h3>Office and tax-authority steps finished inside both journeys</h3><p>Both journeys in the latest targeted run connected the office program and the tax authority, then continued. Connection values are not included.</p></article><article><h3>One taxpayer was saved and the journey continued</h3><p>The full suite at 10:14 UTC failed both journeys during taxpayer selection. The latest targeted run saved one selected taxpayer in each journey and continued.</p></article><article><h3>The new-account journey passed after an earlier failure the same day</h3><p>At 10:21 UTC the new-account journey passed while TC-ON-010 failed. The latest targeted run passed both journeys.</p></article></div>
+      <div class="cards"><article><h3>MüşavirPro verify records the integration request</h3><p>TC-ON-010 clicks Verify on the expanded program panel. The POST to the reviewed integration path is captured before success is asserted. The 28 November full suite passed that journey.</p></article><article><h3>Completed onboarding screens were not repeated</h3><p>A 27 November targeted run passed both journeys without repeating screens. The 28 November full suite passed every test in the project set.</p></article><article><h3>Office and tax-authority steps finished inside both journeys</h3><p>Both onboarding journeys connected the office program and the tax authority before continuing. Connection values are not included. The 28 November full suite passed both journeys.</p></article><article><h3>One taxpayer was saved and the journey continued</h3><p>A full suite at 10:14 UTC on 27 November failed both journeys during taxpayer selection. Later runs saved one selected taxpayer in each journey and continued. The 28 November full suite passed both journeys.</p></article><article><h3>The new-account journey passed after an earlier failure the same day</h3><p>At 10:21 UTC on 27 November the new-account journey passed while TC-ON-010 failed. Both journeys passed in the 28 November full suite.</p></article></div>
     </section>
     <section>
       <h2>Remaining observations</h2>
@@ -50,7 +52,7 @@
     </section>
     <section>
       <h2>Previous execution history</h2>
-      <p class="section-lead">Newest first. The first row is the run shown at the top of this page.</p>
+      <p class="section-lead">Newest first. The first row is the headline execution. Earlier rows with failures are historical records only.</p>
       <div class="table-scroll">
         <table class="history">
           <thead>
@@ -64,73 +66,73 @@
               <th>Record</th>
             </tr>
           </thead>
-          <tbody><tr>
-      <td data-label="Execution">28 November 2026<span>04:49 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-full-suite">Full suite</span><strong>Chromium suite</strong></td>
+          <tbody><tr class="history-current">
+      <td data-label="Execution">28 November 2026 · 04:49 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-full-suite">Full suite</span><span class="scope-sep">·</span><span class="scope-label">Chromium suite</span></div></td>
       <td data-label="Passed">25</td>
       <td data-label="Failed">0</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">7.0m</td>
-      <td data-label="Record">Full Chromium suite. Every configured Chromium test was executed once. None failed.</td>
+      <td data-label="Record">Newest verified execution. Full Chromium suite. Every configured Chromium test was executed once. None failed.</td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>Time not recorded</span></td>
-      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>Onboarding journeys</strong></td>
+      <td data-label="Execution">27 November 2026 · Time not recorded</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">Onboarding journeys</span></div></td>
       <td data-label="Passed">2</td>
       <td data-label="Failed">0</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">2.9m</td>
-      <td data-label="Record">Latest verified run, and the run shown above. Chromium only. The other 23 tests were not run.<details><summary>2 passed scenarios recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
+      <td data-label="Record">Earlier targeted run on 27 November. Chromium only. Two journeys were selected by name. The other 23 tests were not run.<details><summary>2 passed scenarios recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>10:26 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>TC-ON-010 only</strong></td>
+      <td data-label="Execution">27 November 2026 · 10:26 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">TC-ON-010 only</span></div></td>
       <td data-label="Passed">1</td>
       <td data-label="Failed">0</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">48.7s</td>
       <td data-label="Record">Single Chromium test. It reached the signed-in application.<details><summary>1 passed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>10:25 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>TC-ON-010 only</strong></td>
+      <td data-label="Execution">27 November 2026 · 10:25 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">TC-ON-010 only</span></div></td>
       <td data-label="Passed">0</td>
       <td data-label="Failed">1</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">Not printed</td>
       <td data-label="Record">Single Chromium test. Playwright reported 1 failed. No duration was printed.<details><summary>1 failed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>10:23 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>TC-ON-010 only</strong></td>
+      <td data-label="Execution">27 November 2026 · 10:23 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">TC-ON-010 only</span></div></td>
       <td data-label="Passed">0</td>
       <td data-label="Failed">1</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">Not printed</td>
       <td data-label="Record">Single Chromium test. Playwright reported 1 failed. No duration was printed.<details><summary>1 failed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>10:21 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>Onboarding journeys</strong></td>
+      <td data-label="Execution">27 November 2026 · 10:21 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">Onboarding journeys</span></div></td>
       <td data-label="Passed">1</td>
       <td data-label="Failed">1</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">1.5m</td>
       <td data-label="Record">Same two Chromium journeys. The new-account journey passed. TC-ON-010 failed.<details><summary>1 passed scenario recorded</summary><ul><li>new account reaches Overview, signs out, and signs in again</li></ul></details><details><summary>1 failed scenario recorded</summary><ul><li>TC-ON-010 new mailbox continues through practice setup</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>10:14 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-full-suite">Full suite</span><strong>Chromium suite</strong></td>
+      <td data-label="Execution">27 November 2026 · 10:14 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-full-suite">Full suite</span><span class="scope-sep">·</span><span class="scope-label">Chromium suite</span></div></td>
       <td data-label="Passed">17</td>
       <td data-label="Failed">8</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">6.1m</td>
       <td data-label="Record">Last full Chromium suite. 17 other tests passed and are not listed individually. Failure names are the titles recorded in that run.<details><summary>8 failed scenarios recorded</summary><ul><li>TC-ON-001 welcome tour opens for a signed-out visit</li><li>TC-ON-002 welcome tour auto-advances</li><li>TC-ON-003 pause, manual slide selection, and resume</li><li>TC-ON-004 start opens the entry method</li><li>TC-ON-037 Back and refresh keep the phone step</li><li>TC-ON-038 Help opens and closes setup help</li><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">27 November 2026<span>07:54 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-full-suite">Full suite</span><strong>Chromium suite</strong></td>
+      <td data-label="Execution">27 November 2026 · 07:54 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-full-suite">Full suite</span><span class="scope-sep">·</span><span class="scope-label">Chromium suite</span></div></td>
       <td data-label="Passed">3</td>
       <td data-label="Failed">22</td>
       <td data-label="Skipped">0</td>
       <td data-label="Duration">3.1m</td>
       <td data-label="Record">The application was unavailable. The 3 passes are the two public examples and the synthetic tax-number check. Failure names are the titles recorded in that run.<details><summary>3 passed scenarios recorded</summary><ul><li>has title</li><li>get started link</li><li>synthetic VKN meets the live 10-digit rule and is not reused</li></ul></details><details><summary>22 failed scenarios recorded</summary><ul><li>TC-ON-001 welcome tour opens for a signed-out visit</li><li>TC-ON-002 welcome tour auto-advances</li><li>TC-ON-003 pause, manual slide selection, and resume</li><li>TC-ON-004 start opens the entry method</li><li>TC-ON-005 TR/EN switch and Turkish email validation</li><li>TC-ON-006 Continue with email opens the email step</li><li>TC-ON-007 Continue with phone opens the phone step</li><li>TC-ON-008 Change sign-in method returns to the choice</li><li>TC-ON-036 later onboarding URLs are guarded when signed out</li><li>TC-ON-037 Back and refresh keep the phone step</li><li>TC-ON-038 Help opens and closes setup help</li><li>TC-ON-039 mobile welcome and email layout at 375 px</li><li>TC-AUTH-002 Send code stays disabled for empty and blank email</li><li>TC-AUTH-003 invalid email is rejected once, then a valid email opens the code step</li><li>TC-AUTH-004 one invalid edge email stays put, then a valid email opens the code step</li><li>TC-AUTH-014 phone input keeps 10 digits and formats them</li><li>TC-AUTH-015 short and landline numbers are rejected</li><li>TC-AUTH-020 signed-out protected URLs return to welcome</li><li>TC-AUTH-028 Turkish sign-in copy and validation</li><li>TC-AUTH-029 code step cannot be opened before a code is requested</li><li>TC-ON-010 new mailbox continues through practice setup</li><li>new account reaches Overview, signs out, and signs in again</li></ul></details></td>
     </tr><tr>
-      <td data-label="Execution">25 November 2026<span>14:30 UTC</span></td>
-      <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>CI example tests</strong></td>
+      <td data-label="Execution">25 November 2026 · 14:30 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">CI example tests</span></div></td>
       <td data-label="Passed">2</td>
       <td data-label="Failed">0</td>
       <td data-label="Skipped">0</td>

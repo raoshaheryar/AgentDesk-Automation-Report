@@ -49,6 +49,12 @@ h1 {
 }
 .report-date { margin: 0.6rem 0 0; color: #d5e2ee; }
 .mast-meta { display: flex; gap: 0.8rem; align-items: center; margin-top: 1rem; flex-wrap: wrap; }
+.mast-timing { color: #d5e2ee; }
+.scope-line { display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; }
+.scope-sep { color: var(--muted); margin: 0 0.35rem; }
+.scope-label { color: var(--ink); font-size: 0.95rem; font-weight: 650; }
+tbody tr.history-current { background: #f8fbf9; }
+tbody tr.history-current td:first-child { box-shadow: inset 3px 0 0 var(--passed); }
 .chip {
   display: inline-block;
   border-radius: 999px;
