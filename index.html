@@ -13,26 +13,26 @@
     <div class="wrap">
       <p class="eyebrow">Public execution dashboard</p>
       <h1>AgentDesk Playwright Automation</h1>
-      <p class="report-date">Report date 27 November 2026</p>
+      <p class="report-date">Report date 28 November 2026</p>
       <div class="mast-meta">
-        <span class="chip chip-targeted">Targeted run</span>
-        <span>27 November 2026<span>2.9m</span></span>
+        <span class="chip chip-full-suite">Full suite</span>
+        <span>28 November 2026 <span>7.0m</span></span>
       </div>
     </div>
   </header>
   <main class="wrap">
-    <p class="banner">Targeted run. These counts are not a full-suite result.</p>
+    <p class="banner">Full suite. These counts include every test in that execution.</p>
     <section class="stats" aria-label="Result counts">
-      <article class="stat passed"><h2>Passed</h2><p>2</p></article>
+      <article class="stat passed"><h2>Passed</h2><p>25</p></article>
       <article class="stat failed"><h2>Failed</h2><p>0</p></article>
       <article class="stat skipped"><h2>Skipped</h2><p>0</p></article>
-      <article class="stat total"><h2>Total</h2><p>2</p></article>
+      <article class="stat total"><h2>Total</h2><p>25</p></article>
     </section>
-    <p class="headline-note">Chromium only. TC-ON-010 and the new-account journey were selected by name. The other 23 tests in the suite were not run.</p>
+    <p class="headline-note">Full Chromium suite. Every configured Chromium test was executed once. None failed.</p>
     <p class="disclaimer">This is a sanitized summary of verified local executions. A targeted run is not a full-suite result. The local HTML report and local execution files are not part of this site.</p>
     <section id="summary">
       <h2>Test execution summary</h2>
-      <ul><li>Playwright reported 2 passed and 0 failed in 2.9m.</li><li>TC-ON-010 completed practice setup, reached the signed-in application, signed out, and signed in again.</li><li>The new-account journey reached Overview, signed out, and signed in again.</li><li>Each onboarding screen recorded in those two journeys appeared once, then the run moved to the next screen.</li><li>This targeted run does not replace the last full Chromium suite, which finished earlier the same day with 17 passed and 8 failed.</li></ul>
+      <ul><li>Playwright reported 25 passed and 0 failed in 7.0m.</li><li>The full Chromium suite covered every test in the project set, including onboarding, authentication, both signed-in journeys, and the synthetic tax-number check.</li><li>TC-ON-010 and the new-account journey both completed in this same execution.</li><li>TC-ON-010 completed practice setup, reached the signed-in application, signed out, and signed in again.</li><li>The new-account journey reached Overview, signed out, and signed in again.</li></ul>
     </section>
     <section>
       <h2>Automation scenarios covered</h2>
@@ -42,11 +42,11 @@
     <section>
       <h2>Resolved automation issues</h2>
       <p class="section-lead">Each item is limited to behavior confirmed by a later recorded run.</p>
-      <div class="cards"><article><h3>Completed onboarding screens were not repeated</h3><p>The latest targeted run passed both journeys. Each recorded screen appeared once and the run advanced to the next screen.</p></article><article><h3>Office and tax-authority steps finished inside both journeys</h3><p>Both journeys in the latest targeted run connected the office program and the tax authority, then continued. Connection values are not included.</p></article><article><h3>One taxpayer was saved and the journey continued</h3><p>The full suite at 10:14 UTC failed both journeys during taxpayer selection. The latest targeted run saved one selected taxpayer in each journey and continued.</p></article><article><h3>The new-account journey passed after an earlier failure the same day</h3><p>At 10:21 UTC the new-account journey passed while TC-ON-010 failed. The latest targeted run passed both journeys.</p></article></div>
+      <div class="cards"><article><h3>MüşavirPro verify records the integration request</h3><p>TC-ON-010 clicks Verify on the expanded program panel. The POST to the reviewed integration path is captured before success is asserted. The 28 November full suite passed that journey.</p></article><article><h3>Completed onboarding screens were not repeated</h3><p>The latest targeted run passed both journeys. Each recorded screen appeared once and the run advanced to the next screen.</p></article><article><h3>Office and tax-authority steps finished inside both journeys</h3><p>Both journeys in the latest targeted run connected the office program and the tax authority, then continued. Connection values are not included.</p></article><article><h3>One taxpayer was saved and the journey continued</h3><p>The full suite at 10:14 UTC failed both journeys during taxpayer selection. The latest targeted run saved one selected taxpayer in each journey and continued.</p></article><article><h3>The new-account journey passed after an earlier failure the same day</h3><p>At 10:21 UTC the new-account journey passed while TC-ON-010 failed. The latest targeted run passed both journeys.</p></article></div>
     </section>
     <section>
       <h2>Remaining observations</h2>
-      <div class="cards"><article><h3>The last full suite is still 17 passed and 8 failed</h3><p>That Chromium suite started at 10:14 UTC and reported 17 passed, 8 failed, and 0 skipped in 6.1m. It has not been repeated after the later fixes.</p></article><article><h3>Welcome, help, and back cases were not in the latest run</h3><p>Those cases are among the 8 failures from the 10:14 UTC suite. The failure titles are the names recorded then. The latest targeted run did not execute them, so this report does not mark them passed.</p></article><article><h3>An earlier suite the same day did not open the product</h3><p>The 07:54 UTC Chromium suite reported 3 passed and 22 failed in 3.1m. The 3 passes were the two public examples and the synthetic tax-number check. Signed-out product tests did not reach the welcome step because the application was unavailable.</p></article><article><h3>TC-ON-010 failed twice before the passing runs</h3><p>Single-test runs at 10:23 UTC and 10:25 UTC failed. A single-test run at 10:26 UTC passed in 48.7s. The later two-journey run also passed TC-ON-010.</p></article><article><h3>The CI workflow does not run the product suite</h3><p>GitHub Actions runs only the two public example tests. On 25 November 2026 those two passed in 12.6s. That result is not AgentDesk product coverage.</p></article></div>
+      <div class="cards"><article><h3>The latest full suite is 25 passed and 0 failed</h3><p>On 28 November 2026 the full Chromium suite reported 25 passed, 0 failed, and 0 skipped in 7.0m.</p></article><article><h3>An earlier full suite on 27 November reported 8 failures</h3><p>At 10:14 UTC that suite reported 17 passed and 8 failed in 6.1m. That record stays in the history table below.</p></article><article><h3>An earlier suite the same day did not open the product</h3><p>The 07:54 UTC Chromium suite reported 3 passed and 22 failed in 3.1m. The 3 passes were the two public examples and the synthetic tax-number check. Signed-out product tests did not reach the welcome step because the application was unavailable.</p></article><article><h3>TC-ON-010 failed twice before the passing runs</h3><p>Single-test runs at 10:23 UTC and 10:25 UTC failed. A single-test run at 10:26 UTC passed in 48.7s. The later two-journey run also passed TC-ON-010.</p></article><article><h3>The CI workflow does not run the product suite</h3><p>GitHub Actions runs only the two public example tests. On 25 November 2026 those two passed in 12.6s. That result is not AgentDesk product coverage.</p></article></div>
     </section>
     <section>
       <h2>Previous execution history</h2>
@@ -65,6 +65,14 @@
             </tr>
           </thead>
           <tbody><tr>
+      <td data-label="Execution">28 November 2026<span>04:49 UTC</span></td>
+      <td data-label="Scope"><span class="chip chip-full-suite">Full suite</span><strong>Chromium suite</strong></td>
+      <td data-label="Passed">25</td>
+      <td data-label="Failed">0</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">7.0m</td>
+      <td data-label="Record">Full Chromium suite. Every configured Chromium test was executed once. None failed.</td>
+    </tr><tr>
       <td data-label="Execution">27 November 2026<span>Time not recorded</span></td>
       <td data-label="Scope"><span class="chip chip-targeted">Targeted run</span><strong>Onboarding journeys</strong></td>
       <td data-label="Passed">2</td>
