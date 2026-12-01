@@ -18,26 +18,26 @@
         <div class="mast-scope">
           <span class="chip chip-targeted">Targeted run</span>
           <span class="scope-sep">·</span>
-          <span class="scope-label">Documents workflow</span>
+          <span class="scope-label">Happy path E2E</span>
         </div>
         <span class="mast-meta-divider">·</span>
-        <span class="mast-timing">1 December 2026 · 14:11 UTC · 21.0m</span>
+        <span class="mast-timing">1 December 2026 · 14:34 UTC · 6.0m</span>
       </div>
     </div>
   </header>
   <main class="wrap">
     <p class="banner">Targeted run. These counts are not a full-suite result.</p>
     <section class="stats" aria-label="Result counts">
-      <article class="stat passed"><h2>Passed</h2><p>3</p></article>
-      <article class="stat failed"><h2>Failed</h2><p>0</p></article>
+      <article class="stat passed"><h2>Passed</h2><p>2</p></article>
+      <article class="stat failed"><h2>Failed</h2><p>1</p></article>
       <article class="stat skipped"><h2>Skipped</h2><p>0</p></article>
       <article class="stat total"><h2>Total</h2><p>3</p></article>
     </section>
-    <p class="headline-note">Targeted Chromium run. Three workflow documents for the configured taxpayer. Upload was skipped when fixtures were already on the list. MüşavirPro posting was confirmed for all three fixtures. The selected Playwright test reported one failed exit after a long post wait. Document outcomes are listed below.</p>
+    <p class="headline-note">Full happy-path serial run from registration. Account registration, same-email login, and document uploads completed. MüşavirPro posting was confirmed for POS and Z-report. The commercial purchase invoice step was stopped before post confirmation. Document outcomes are listed below.</p>
     <p class="disclaimer">This is a sanitized summary of verified local executions. A targeted run is not a full-suite result. The local HTML report and local execution files are not part of this site.</p>
     <section id="summary">
       <h2>Test execution summary</h2>
-      <ul><li>Three workflow fixtures were already on the Documents list. The automation did not open the upload dialog again.</li><li>POS and Z-report were already on Posted. The commercial purchase invoice was prepared and posted in this run.</li><li>Posted-tab verification was captured for the commercial purchase invoice. This summary does not include local evidence files or account values.</li><li>Playwright reported 25 passed and 0 failed in 7.0m.</li><li>The full Chromium suite covered every test in the project set, including onboarding, authentication, both signed-in journeys, and the synthetic tax-number check.</li></ul>
+      <ul><li>Registration, program connections, and taxpayer save completed on a new practice account.</li><li>Same-email sign-out and sign-in reached Overview without repeating onboarding screens.</li><li>POS receipt uploaded and posted. Z-report confirmed on Posted. Commercial purchase invoice was uploaded. Posting was not finished after the run was stopped.</li><li>Playwright reported 25 passed and 0 failed in 7.0m.</li><li>The full Chromium suite covered every test in the project set, including onboarding, authentication, both signed-in journeys, and the synthetic tax-number check.</li></ul>
     </section>
     <section>
       <h2>Automation scenarios covered</h2>
@@ -70,6 +70,14 @@
             </tr>
           </thead>
           <tbody><tr class="history-current">
+      <td data-label="Execution">1 December 2026 · 14:34 UTC</td>
+      <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">Happy path E2E</span></div></td>
+      <td data-label="Passed">2</td>
+      <td data-label="Failed">1</td>
+      <td data-label="Skipped">0</td>
+      <td data-label="Duration">6.0m</td>
+      <td data-label="Record"><div class="record-cell"><p class="record-note">Full happy-path serial run from registration. Account registration, same-email login, and document uploads completed. MüşavirPro posting was confirmed for POS and Z-report. The commercial purchase invoice step was stopped before post confirmation. Document outcomes are listed below.</p><details class="scenario-details"><summary>2 passed scenarios recorded</summary><ul class="scenario-list"><li>POS purchase receipt posted to MüşavirPro</li><li>Z-report posted to MüşavirPro</li></ul></details><details class="scenario-details"><summary>1 failed scenario recorded</summary><ul class="scenario-list"><li>Commercial purchase invoice posted to MüşavirPro</li></ul></details></div></td>
+    </tr><tr>
       <td data-label="Execution">1 December 2026 · 14:11 UTC</td>
       <td data-label="Scope"><div class="scope-line"><span class="chip chip-targeted">Targeted run</span><span class="scope-sep">·</span><span class="scope-label">Documents workflow</span></div></td>
       <td data-label="Passed">3</td>
